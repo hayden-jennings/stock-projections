@@ -1,0 +1,1501 @@
+/debug/search/?q=NVDA
+{
+    "query": "NVDA",
+    "quotes": [
+        {
+            "exchange": "NMS",
+            "shortname": "NVIDIA Corporation",
+            "quoteType": "EQUITY",
+            "symbol": "NVDA",
+            "index": "quotes",
+            "score": 11398500.0,
+            "typeDisp": "equity",
+            "longname": "NVIDIA Corporation",
+            "exchDisp": "NASDAQ",
+            "sector": "Technology",
+            "sectorDisp": "Technology",
+            "industry": "Semiconductors",
+            "industryDisp": "Semiconductors",
+            "dispSecIndFlag": true,
+            "isYahooFinance": true,
+            "prevName": "Usual Stablecoin",
+            "nameChangeDate": "2026-04-05"
+        },
+        {
+            "exchange": "BUE",
+            "shortname": "NVIDIA CORP CEDEAR EACH 24 REP ",
+            "quoteType": "EQUITY",
+            "symbol": "NVDA.BA",
+            "index": "quotes",
+            "score": 20003.0,
+            "typeDisp": "equity",
+            "longname": "NVIDIA Corporation",
+            "exchDisp": "Buenos Aires",
+            "sector": "Technology",
+            "sectorDisp": "Technology",
+            "industry": "Semiconductors",
+            "industryDisp": "Semiconductors",
+            "isYahooFinance": true,
+            "prevName": "Usual Stablecoin",
+            "nameChangeDate": "2026-04-05"
+        },
+        {
+            "exchange": "LSE",
+            "shortname": "LEVERAGE SHARES PUBLIC LIMITED ",
+            "quoteType": "ETF",
+            "symbol": "SNDE.L",
+            "index": "quotes",
+            "score": 20003.0,
+            "typeDisp": "etf",
+            "longname": "Leverage Shares -3x Short Nvidia (NVDA) ETP Securities",
+            "exchDisp": "London",
+            "isYahooFinance": true
+        },
+        {
+            "exchange": "OPR",
+            "shortname": "NVDA Dec 2026 410.000 call",
+            "quoteType": "OPTION",
+            "symbol": "NVDA261218C00410000",
+            "index": "quotes",
+            "score": 20002.0,
+            "typeDisp": "option",
+            "longname": "NVDA Dec 2026 410.000 call",
+            "exchDisp": "OPR",
+            "isYahooFinance": true
+        },
+        {
+            "exchange": "OPR",
+            "shortname": "NVDA Jun 2026 100.000 put",
+            "quoteType": "OPTION",
+            "symbol": "NVDA260618P00100000",
+            "index": "quotes",
+            "score": 20002.0,
+            "typeDisp": "option",
+            "longname": "NVDA Jun 2026 100.000 put",
+            "exchDisp": "OPR",
+            "isYahooFinance": true
+        },
+        {
+            "exchange": "OPR",
+            "shortname": "NVDA Jun 2026 255.000 call",
+            "quoteType": "OPTION",
+            "symbol": "NVDA260618C00255000",
+            "index": "quotes",
+            "score": 20002.0,
+            "typeDisp": "option",
+            "longname": "NVDA Jun 2026 255.000 call",
+            "exchDisp": "OPR",
+            "isYahooFinance": true
+        },
+        {
+            "exchange": "OPR",
+            "shortname": "NVDA Jun 2026 130.000 put",
+            "quoteType": "OPTION",
+            "symbol": "NVDA260618P00130000",
+            "index": "quotes",
+            "score": 20002.0,
+            "typeDisp": "option",
+            "longname": "NVDA Jun 2026 130.000 put",
+            "exchDisp": "OPR",
+            "isYahooFinance": true
+        }
+    ],
+    "news": [
+        {
+            "uuid": "283b19e1-eb8a-372a-9c77-edb0fb563275",
+            "title": "NVIDIA CEO Jensen Huang Says AGI Is Here. If He’s Right, These Stocks Win Big",
+            "publisher": "24/7 Wall St.",
+            "link": "https://finance.yahoo.com/m/283b19e1-eb8a-372a-9c77-edb0fb563275/nvidia-ceo-jensen-huang-says.html",
+            "providerPublishTime": 1775401124,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/fBee48Pl.NkdVTugcLL.Hg--~B/aD03Njc7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/89bebc02b2a221c8404191478869840c",
+                        "width": 1366,
+                        "height": 767,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/Oqi.hAZuzGYeuQLiIScZkg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/89bebc02b2a221c8404191478869840c",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "AMZN",
+                "NVDA"
+            ]
+        },
+        {
+            "uuid": "8306bf89-ff56-367c-adee-79c8648db6b3",
+            "title": "Nvidia’s Trillion Dollar AI Goal And Groq Deal Reframe Valuation",
+            "publisher": "Simply Wall St.",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-trillion-dollar-ai-goal-081310903.html",
+            "providerPublishTime": 1775376790,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/ThKtT6bZ2uQ.hQLRanR2Wg--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/ce92e7ae6d602b61807a836f4291633e",
+                        "width": 1194,
+                        "height": 432,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/QCokH0K43v54eDo_UdN_eg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/ce92e7ae6d602b61807a836f4291633e",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "NVDA",
+                "GROQ.PVT"
+            ]
+        },
+        {
+            "uuid": "b00c0e5b-8bee-3e81-bad4-6b2579388217",
+            "title": "The 1 Stat That Proves Nvidia Remains a Screaming Buy Below $200",
+            "publisher": "24/7 Wall St.",
+            "link": "https://finance.yahoo.com/m/b00c0e5b-8bee-3e81-bad4-6b2579388217/the-1-stat-that-proves-nvidia.html",
+            "providerPublishTime": 1775395960,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/exVBUBnsikHWMEd.5bhCaw--~B/aD03MjA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/1e67adedf03a9732527fa027614def7e",
+                        "width": 1280,
+                        "height": 720,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/RoOxeauWuVlsFIS0rk_lCw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/1e67adedf03a9732527fa027614def7e",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "NVDA"
+            ]
+        },
+        {
+            "uuid": "d5502b68-2e87-398f-b1f1-eda6e435e8c3",
+            "title": "5 Things to Know About OpenAI Before Its IPO",
+            "publisher": "Motley Fool",
+            "link": "https://finance.yahoo.com/m/d5502b68-2e87-398f-b1f1-eda6e435e8c3/5-things-to-know-about-openai.html",
+            "providerPublishTime": 1775419440,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/TPeeFKoxEHy2O1dwWlDpKA--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/7a03d878a580e95b139514a6a7eb1535",
+                        "width": 1200,
+                        "height": 800,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/TUURwMgRNjERz5XoFp3n2Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/7a03d878a580e95b139514a6a7eb1535",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "NVDA",
+                "INTC"
+            ]
+        },
+        {
+            "uuid": "9ba2bf22-94cd-3288-8967-56c3364d7cef",
+            "title": "A Generational Investment Opportunity: 3 AI Stocks I'm Buying Now",
+            "publisher": "Motley Fool",
+            "link": "https://finance.yahoo.com/m/9ba2bf22-94cd-3288-8967-56c3364d7cef/a-generational-investment.html",
+            "providerPublishTime": 1775414100,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/85.vdne8_3CWWAzhCOrdIw--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/657a6aa4fd8e1817f73481928f8272c1",
+                        "width": 1400,
+                        "height": 933,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/0tMv9mQTc59yr4W6kOxTVg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/657a6aa4fd8e1817f73481928f8272c1",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "NVDA",
+                "AVGO",
+                "INTC"
+            ]
+        },
+        {
+            "uuid": "8ef5c9ae-d0e2-3df1-85b5-d87247fe04ac",
+            "title": "Wall Street's Most Consequential Company -- Whose Shares Have Gained 464,000% Since 1999 -- Turns 33 Today",
+            "publisher": "Motley Fool",
+            "link": "https://finance.yahoo.com/m/8ef5c9ae-d0e2-3df1-85b5-d87247fe04ac/wall-street%27s-most.html",
+            "providerPublishTime": 1775391960,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/uJ4hH5sagk3Lxn0_OTcmRQ--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/105262f9abed0aa5b0becac6250307e4",
+                        "width": 1400,
+                        "height": 933,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/4oCTkSjcpdcvM3G1G7UChA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/105262f9abed0aa5b0becac6250307e4",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "NVDA",
+                "INTC"
+            ]
+        },
+        {
+            "uuid": "3ad7bfe7-908a-300f-b9a5-e5e7ae030c2f",
+            "title": "2 Stocks About To Make a Killing on the SpaceX IPO",
+            "publisher": "Motley Fool",
+            "link": "https://finance.yahoo.com/m/3ad7bfe7-908a-300f-b9a5-e5e7ae030c2f/2-stocks-about-to-make-a.html",
+            "providerPublishTime": 1775410500,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/8i6NiS2lhVPmlaS_GnWjZg--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c5e04d59716e7e383f77d56e38563325",
+                        "width": 1400,
+                        "height": 933,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/FDpUl7.FNac9i0PyS9Rq1w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c5e04d59716e7e383f77d56e38563325",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "SPAX.PVT",
+                "NVDA",
+                "INTC"
+            ]
+        },
+        {
+            "uuid": "9f9412c8-df31-3622-ae7c-27a6966dfef1",
+            "title": "Prediction: This Will Be Nvidia's Stock Price by the End of the Year",
+            "publisher": "Motley Fool",
+            "link": "https://finance.yahoo.com/m/9f9412c8-df31-3622-ae7c-27a6966dfef1/prediction%3A-this-will-be.html",
+            "providerPublishTime": 1775377320,
+            "type": "STORY",
+            "thumbnail": {
+                "resolutions": [
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/OSTIlPYOZdGlzgcP1Vq8iA--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e44fa90be3b52c6510c9240e4c99c225",
+                        "width": 1200,
+                        "height": 800,
+                        "tag": "original"
+                    },
+                    {
+                        "url": "https://s.yimg.com/uu/api/res/1.2/RS7g_5yWZA7v1iTafvpitg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e44fa90be3b52c6510c9240e4c99c225",
+                        "width": 140,
+                        "height": 140,
+                        "tag": "140x140"
+                    }
+                ]
+            },
+            "relatedTickers": [
+                "NVDA",
+                "CL=F",
+                "INTC",
+                "GOOG",
+                "AMZN",
+                "META",
+                "MSFT"
+            ]
+        }
+    ]
+}
+
+/debug/ticker/NVDA/info
+{
+    "symbol": "NVDA",
+    "data": {
+        "address1": "2788 San Tomas Expressway",
+        "city": "Santa Clara",
+        "state": "CA",
+        "zip": "95051",
+        "country": "United States",
+        "phone": "408 486 2000",
+        "website": "https://www.nvidia.com",
+        "industry": "Semiconductors",
+        "industryKey": "semiconductors",
+        "industryDisp": "Semiconductors",
+        "sector": "Technology",
+        "sectorKey": "technology",
+        "sectorDisp": "Technology",
+        "longBusinessSummary": "NVIDIA Corporation operates as a data center scale AI infrastructure company. The company operates through two segments, Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. The company sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants worldwide. It has a collaboration with Tech Mahindra Limited to develop artificial intelligence powered telco network operations reasoning agent. The company has a strategic partnership with Lumentum Holdings Inc. to develop optics technologies for AI and data centers. It also has a strategic partnership with Nebius Group N.V. to develop and deploy hyperscale cloud for the artificial intelligence market. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
+        "fullTimeEmployees": 42000,
+        "companyOfficers": [
+            {
+                "maxAge": 1,
+                "name": "Mr. Jen-Hsun  Huang",
+                "age": 62,
+                "title": "Co-Founder, CEO & Director",
+                "yearBorn": 1963,
+                "fiscalYear": 2025,
+                "totalPay": 11054945,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Ms. Colette M. Kress",
+                "age": 58,
+                "title": "Executive VP & CFO",
+                "yearBorn": 1967,
+                "fiscalYear": 2025,
+                "totalPay": 1512641,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Ms. Debora  Shoquist",
+                "age": 70,
+                "title": "Executive Vice President of Operations",
+                "yearBorn": 1955,
+                "fiscalYear": 2025,
+                "totalPay": 1379071,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Mr. Timothy S. Teter J.D.",
+                "age": 58,
+                "title": "Executive VP, General Counsel & Secretary",
+                "yearBorn": 1967,
+                "fiscalYear": 2025,
+                "totalPay": 1362989,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Mr. Ajay K. Puri",
+                "age": 70,
+                "title": "Executive Vice President of Worldwide Field Operations",
+                "yearBorn": 1955,
+                "fiscalYear": 2025,
+                "totalPay": 2313851,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Mr. Chris A. Malachowsky",
+                "title": "Co-Founder",
+                "fiscalYear": 2025,
+                "totalPay": 320000,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Mr. Donald F. Robertson Jr.",
+                "age": 56,
+                "title": "VP & Chief Accounting Officer",
+                "yearBorn": 1969,
+                "fiscalYear": 2025,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Prof. William J. Dally Ph.D.",
+                "age": 64,
+                "title": "Chief Scientist & Senior VP of Research",
+                "yearBorn": 1961,
+                "fiscalYear": 2025,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Mr. Toshiya  Hari",
+                "title": "Vice President of Investor Relations & Strategic Finance",
+                "fiscalYear": 2025,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            },
+            {
+                "maxAge": 1,
+                "name": "Ms. Mylene  Mangalindan",
+                "title": "Vice President of Corporate Communications",
+                "fiscalYear": 2025,
+                "exercisedValue": 0,
+                "unexercisedValue": 0
+            }
+        ],
+        "auditRisk": 5,
+        "boardRisk": 9,
+        "compensationRisk": 4,
+        "shareHolderRightsRisk": 8,
+        "overallRisk": 8,
+        "governanceEpochDate": 1775001600,
+        "compensationAsOfEpochDate": 1767139200,
+        "irWebsite": "http://phx.corporate-ir.net/phoenix.zhtml?c=116466&p=irol-IRHome",
+        "executiveTeam": [],
+        "maxAge": 86400,
+        "priceHint": 2,
+        "previousClose": 175.75,
+        "open": 172.18,
+        "dayLow": 171.37,
+        "dayHigh": 177.48,
+        "regularMarketPreviousClose": 175.75,
+        "regularMarketOpen": 172.18,
+        "regularMarketDayLow": 171.37,
+        "regularMarketDayHigh": 177.48,
+        "dividendRate": 0.04,
+        "dividendYield": 0.02,
+        "exDividendDate": 1773187200,
+        "payoutRatio": 0.0082,
+        "fiveYearAvgDividendYield": 0.05,
+        "beta": 2.335,
+        "trailingPE": 36.20204,
+        "forwardPE": 15.957576,
+        "volume": 141415327,
+        "regularMarketVolume": 141415327,
+        "averageVolume": 181054580,
+        "averageVolume10days": 183987810,
+        "averageDailyVolume10Day": 183987810,
+        "bid": 177.2,
+        "ask": 177.7,
+        "bidSize": 2,
+        "askSize": 2,
+        "marketCap": 4311464017920,
+        "nonDilutedMarketCap": 4310577000000,
+        "fiftyTwoWeekLow": 86.62,
+        "fiftyTwoWeekHigh": 212.19,
+        "allTimeHigh": 212.19,
+        "allTimeLow": 0.033333,
+        "priceToSalesTrailing12Months": 19.966211,
+        "fiftyDayAverage": 182.651,
+        "twoHundredDayAverage": 179.8177,
+        "trailingAnnualDividendRate": 0.04,
+        "trailingAnnualDividendYield": 0.00022759601,
+        "currency": "USD",
+        "tradeable": false,
+        "enterpriseValue": 4259432890368,
+        "profitMargins": 0.55603004,
+        "floatShares": 23321925000,
+        "sharesOutstanding": 24300000000,
+        "sharesShort": 229241850,
+        "sharesShortPriorMonth": 254311707,
+        "sharesShortPreviousMonthDate": 1770940800,
+        "dateShortInterest": 1773360000,
+        "sharesPercentSharesOut": 0.0094,
+        "heldPercentInsiders": 0.04212,
+        "heldPercentInstitutions": 0.69727,
+        "shortRatio": 1.28,
+        "shortPercentOfFloat": 0.0098,
+        "impliedSharesOutstanding": 24305000000,
+        "bookValue": 6.472,
+        "priceToBook": 27.408838,
+        "lastFiscalYearEnd": 1769299200,
+        "nextFiscalYearEnd": 1800835200,
+        "mostRecentQuarter": 1769299200,
+        "earningsQuarterlyGrowth": 0.945,
+        "netIncomeToCommon": 120066998272,
+        "trailingEps": 4.9,
+        "forwardEps": 11.11635,
+        "lastSplitFactor": "10:1",
+        "lastSplitDate": 1717977600,
+        "enterpriseToRevenue": 19.725,
+        "enterpriseToEbitda": 31.971,
+        "52WeekChange": 0.8167759,
+        "SandP52WeekChange": 0.30034864,
+        "lastDividendValue": 0.01,
+        "lastDividendDate": 1773187200,
+        "quoteType": "EQUITY",
+        "currentPrice": 177.39,
+        "targetHighPrice": 380.0,
+        "targetLowPrice": 140.0,
+        "targetMeanPrice": 268.22195,
+        "targetMedianPrice": 265.0,
+        "recommendationMean": 1.28333,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 56,
+        "totalCash": 62556000256,
+        "totalCashPerShare": 2.574,
+        "ebitda": 133230002176,
+        "totalDebt": 11411999744,
+        "quickRatio": 3.141,
+        "currentRatio": 3.905,
+        "totalRevenue": 215938007040,
+        "debtToEquity": 7.255,
+        "revenuePerShare": 8.865,
+        "returnOnAssets": 0.51188,
+        "returnOnEquity": 1.01485,
+        "grossProfits": 153462996992,
+        "freeCashflow": 58128998400,
+        "operatingCashflow": 102717997056,
+        "earningsGrowth": 0.956,
+        "revenueGrowth": 0.732,
+        "grossMargins": 0.71068,
+        "ebitdaMargins": 0.61698,
+        "operatingMargins": 0.65024,
+        "financialCurrency": "USD",
+        "symbol": "NVDA",
+        "language": "en-US",
+        "region": "US",
+        "typeDisp": "Equity",
+        "quoteSourceName": "Nasdaq Real Time Price",
+        "triggerable": true,
+        "customPriceAlertConfidence": "HIGH",
+        "longName": "NVIDIA Corporation",
+        "hasPrePostMarketData": true,
+        "firstTradeDateMilliseconds": 917015400000,
+        "postMarketChangePercent": -0.40549034,
+        "postMarketPrice": 176.6707,
+        "postMarketChange": -0.7192993,
+        "regularMarketChange": 1.6399994,
+        "regularMarketDayRange": "171.37 - 177.48",
+        "fullExchangeName": "NasdaqGS",
+        "averageDailyVolume3Month": 181054580,
+        "fiftyTwoWeekLowChange": 90.77,
+        "fiftyTwoWeekLowChangePercent": 1.0479103,
+        "fiftyTwoWeekRange": "86.62 - 212.19",
+        "fiftyTwoWeekHighChange": -34.800003,
+        "fiftyTwoWeekHighChangePercent": -0.16400397,
+        "fiftyTwoWeekChangePercent": 81.67759,
+        "dividendDate": 1775001600,
+        "earningsTimestamp": 1779307200,
+        "earningsTimestampStart": 1779307200,
+        "earningsTimestampEnd": 1779307200,
+        "earningsCallTimestampStart": 1772056800,
+        "earningsCallTimestampEnd": 1772056800,
+        "isEarningsDateEstimate": false,
+        "epsTrailingTwelveMonths": 4.9,
+        "epsForward": 11.11635,
+        "epsCurrentYear": 8.29457,
+        "priceEpsCurrentYear": 21.38628,
+        "fiftyDayAverageChange": -5.2610016,
+        "fiftyDayAverageChangePercent": -0.028803574,
+        "twoHundredDayAverageChange": -2.4277039,
+        "twoHundredDayAverageChangePercent": -0.013500917,
+        "sourceInterval": 15,
+        "exchangeDataDelayedBy": 0,
+        "corporateActions": [],
+        "postMarketTime": 1775174399,
+        "regularMarketTime": 1775160001,
+        "prevName": "Usual Stablecoin",
+        "nameChangeDate": "2026-04-05",
+        "averageAnalystRating": "1.3 - Strong Buy",
+        "cryptoTradeable": false,
+        "marketState": "CLOSED",
+        "exchange": "NMS",
+        "messageBoardId": "finmb_32307",
+        "exchangeTimezoneName": "America/New_York",
+        "exchangeTimezoneShortName": "EDT",
+        "gmtOffSetMilliseconds": -14400000,
+        "market": "us_market",
+        "esgPopulated": false,
+        "regularMarketChangePercent": 0.9331433,
+        "regularMarketPrice": 177.39,
+        "shortName": "NVIDIA Corporation",
+        "displayName": "NVIDIA",
+        "trailingPegRatio": 0.7207
+    }
+}
+
+/debug/ticker/NVDA/fast-info
+{
+    "symbol": "NVDA",
+    "data": {
+        "currency": "USD",
+        "dayHigh": 177.49000549316406,
+        "dayLow": 171.3699951171875,
+        "exchange": "NMS",
+        "fiftyDayAverage": 182.6509994506836,
+        "lastPrice": 177.38999938964844,
+        "lastVolume": 143143200,
+        "marketCap": 4311463935165.4053,
+        "open": 172.17999267578125,
+        "previousClose": 176.0799,
+        "quoteType": "EQUITY",
+        "regularMarketPreviousClose": 175.75,
+        "shares": 24305000000,
+        "tenDayAverageVolume": 183987810,
+        "threeMonthAverageVolume": 181094501,
+        "timezone": "America/New_York",
+        "twoHundredDayAverage": 179.81770027160644,
+        "yearChange": 0.8167759166173746,
+        "yearHigh": 212.19000244140625,
+        "yearLow": 86.62000274658203
+    }
+}
+
+/debug/ticker/NVDA/income-stmt
+{
+    "symbol": "NVDA",
+    "data": [
+        {
+            "index": "Tax Effect Of Unusual Items",
+            "2026-01-31 00:00:00": 0.0,
+            "2025-01-31 00:00:00": 0.0,
+            "2024-01-31 00:00:00": 0.0,
+            "2023-01-31 00:00:00": -284130000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Tax Rate For Calcs",
+            "2026-01-31 00:00:00": 0.15117,
+            "2025-01-31 00:00:00": 0.132649,
+            "2024-01-31 00:00:00": 0.12,
+            "2023-01-31 00:00:00": 0.21,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Normalized EBITDA",
+            "2026-01-31 00:00:00": 144552000000.0,
+            "2025-01-31 00:00:00": 86137000000.0,
+            "2024-01-31 00:00:00": 35583000000.0,
+            "2023-01-31 00:00:00": 7339000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Total Unusual Items",
+            "2026-01-31 00:00:00": null,
+            "2025-01-31 00:00:00": 0.0,
+            "2024-01-31 00:00:00": 0.0,
+            "2023-01-31 00:00:00": -1353000000.0,
+            "2022-01-31 00:00:00": 0.0
+        },
+        {
+            "index": "Total Unusual Items Excluding Goodwill",
+            "2026-01-31 00:00:00": null,
+            "2025-01-31 00:00:00": 0.0,
+            "2024-01-31 00:00:00": 0.0,
+            "2023-01-31 00:00:00": -1353000000.0,
+            "2022-01-31 00:00:00": 0.0
+        },
+        {
+            "index": "Net Income From Continuing Operation Net Minority Interest",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 4368000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Reconciled Depreciation",
+            "2026-01-31 00:00:00": 2843000000.0,
+            "2025-01-31 00:00:00": 1864000000.0,
+            "2024-01-31 00:00:00": 1508000000.0,
+            "2023-01-31 00:00:00": 1543000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Reconciled Cost Of Revenue",
+            "2026-01-31 00:00:00": 62475000000.0,
+            "2025-01-31 00:00:00": 32639000000.0,
+            "2024-01-31 00:00:00": 16621000000.0,
+            "2023-01-31 00:00:00": 11618000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "EBITDA",
+            "2026-01-31 00:00:00": 144552000000.0,
+            "2025-01-31 00:00:00": 86137000000.0,
+            "2024-01-31 00:00:00": 35583000000.0,
+            "2023-01-31 00:00:00": 5986000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "EBIT",
+            "2026-01-31 00:00:00": 141709000000.0,
+            "2025-01-31 00:00:00": 84273000000.0,
+            "2024-01-31 00:00:00": 34075000000.0,
+            "2023-01-31 00:00:00": 4443000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Net Interest Income",
+            "2026-01-31 00:00:00": 2041000000.0,
+            "2025-01-31 00:00:00": 1539000000.0,
+            "2024-01-31 00:00:00": 609000000.0,
+            "2023-01-31 00:00:00": 5000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Interest Expense",
+            "2026-01-31 00:00:00": 259000000.0,
+            "2025-01-31 00:00:00": 247000000.0,
+            "2024-01-31 00:00:00": 257000000.0,
+            "2023-01-31 00:00:00": 262000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Interest Income",
+            "2026-01-31 00:00:00": 2300000000.0,
+            "2025-01-31 00:00:00": 1786000000.0,
+            "2024-01-31 00:00:00": 866000000.0,
+            "2023-01-31 00:00:00": 267000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Normalized Income",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 5436870000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Net Income From Continuing And Discontinued Operation",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 4368000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Total Expenses",
+            "2026-01-31 00:00:00": 85551000000.0,
+            "2025-01-31 00:00:00": 49044000000.0,
+            "2024-01-31 00:00:00": 27950000000.0,
+            "2023-01-31 00:00:00": 21397000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Total Operating Income As Reported",
+            "2026-01-31 00:00:00": 130387000000.0,
+            "2025-01-31 00:00:00": 81453000000.0,
+            "2024-01-31 00:00:00": 32972000000.0,
+            "2023-01-31 00:00:00": 4224000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Diluted Average Shares",
+            "2026-01-31 00:00:00": 24514000000.0,
+            "2025-01-31 00:00:00": 24804000000.0,
+            "2024-01-31 00:00:00": 24940000000.0,
+            "2023-01-31 00:00:00": 25070000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Basic Average Shares",
+            "2026-01-31 00:00:00": 24359000000.0,
+            "2025-01-31 00:00:00": 24555000000.0,
+            "2024-01-31 00:00:00": 24690000000.0,
+            "2023-01-31 00:00:00": 24870000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Diluted EPS",
+            "2026-01-31 00:00:00": 4.9,
+            "2025-01-31 00:00:00": 2.94,
+            "2024-01-31 00:00:00": 1.19,
+            "2023-01-31 00:00:00": 0.174,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Basic EPS",
+            "2026-01-31 00:00:00": 4.93,
+            "2025-01-31 00:00:00": 2.97,
+            "2024-01-31 00:00:00": 1.21,
+            "2023-01-31 00:00:00": 0.176,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Diluted NI Availto Com Stockholders",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 4368000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Net Income Common Stockholders",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 4368000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Net Income",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 4368000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Net Income Including Noncontrolling Interests",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 4368000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Net Income Continuous Operations",
+            "2026-01-31 00:00:00": 120067000000.0,
+            "2025-01-31 00:00:00": 72880000000.0,
+            "2024-01-31 00:00:00": 29760000000.0,
+            "2023-01-31 00:00:00": 4368000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Tax Provision",
+            "2026-01-31 00:00:00": 21383000000.0,
+            "2025-01-31 00:00:00": 11146000000.0,
+            "2024-01-31 00:00:00": 4058000000.0,
+            "2023-01-31 00:00:00": -187000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Pretax Income",
+            "2026-01-31 00:00:00": 141450000000.0,
+            "2025-01-31 00:00:00": 84026000000.0,
+            "2024-01-31 00:00:00": 33818000000.0,
+            "2023-01-31 00:00:00": 4181000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Other Income Expense",
+            "2026-01-31 00:00:00": 9022000000.0,
+            "2025-01-31 00:00:00": 1034000000.0,
+            "2024-01-31 00:00:00": 237000000.0,
+            "2023-01-31 00:00:00": -1401000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Other Non Operating Income Expenses",
+            "2026-01-31 00:00:00": 9022000000.0,
+            "2025-01-31 00:00:00": 1034000000.0,
+            "2024-01-31 00:00:00": 237000000.0,
+            "2023-01-31 00:00:00": -48000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Special Income Charges",
+            "2026-01-31 00:00:00": null,
+            "2025-01-31 00:00:00": 0.0,
+            "2024-01-31 00:00:00": 0.0,
+            "2023-01-31 00:00:00": -1353000000.0,
+            "2022-01-31 00:00:00": 0.0
+        },
+        {
+            "index": "Restructuring And Mergern Acquisition",
+            "2026-01-31 00:00:00": null,
+            "2025-01-31 00:00:00": 0.0,
+            "2024-01-31 00:00:00": 0.0,
+            "2023-01-31 00:00:00": 1353000000.0,
+            "2022-01-31 00:00:00": 0.0
+        },
+        {
+            "index": "Net Non Operating Interest Income Expense",
+            "2026-01-31 00:00:00": 2041000000.0,
+            "2025-01-31 00:00:00": 1539000000.0,
+            "2024-01-31 00:00:00": 609000000.0,
+            "2023-01-31 00:00:00": 5000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Interest Expense Non Operating",
+            "2026-01-31 00:00:00": 259000000.0,
+            "2025-01-31 00:00:00": 247000000.0,
+            "2024-01-31 00:00:00": 257000000.0,
+            "2023-01-31 00:00:00": 262000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Interest Income Non Operating",
+            "2026-01-31 00:00:00": 2300000000.0,
+            "2025-01-31 00:00:00": 1786000000.0,
+            "2024-01-31 00:00:00": 866000000.0,
+            "2023-01-31 00:00:00": 267000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Operating Income",
+            "2026-01-31 00:00:00": 130387000000.0,
+            "2025-01-31 00:00:00": 81453000000.0,
+            "2024-01-31 00:00:00": 32972000000.0,
+            "2023-01-31 00:00:00": 5577000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Operating Expense",
+            "2026-01-31 00:00:00": 23076000000.0,
+            "2025-01-31 00:00:00": 16405000000.0,
+            "2024-01-31 00:00:00": 11329000000.0,
+            "2023-01-31 00:00:00": 9779000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Research And Development",
+            "2026-01-31 00:00:00": 18497000000.0,
+            "2025-01-31 00:00:00": 12914000000.0,
+            "2024-01-31 00:00:00": 8675000000.0,
+            "2023-01-31 00:00:00": 7339000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Selling General And Administration",
+            "2026-01-31 00:00:00": 4579000000.0,
+            "2025-01-31 00:00:00": 3491000000.0,
+            "2024-01-31 00:00:00": 2654000000.0,
+            "2023-01-31 00:00:00": 2440000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Gross Profit",
+            "2026-01-31 00:00:00": 153463000000.0,
+            "2025-01-31 00:00:00": 97858000000.0,
+            "2024-01-31 00:00:00": 44301000000.0,
+            "2023-01-31 00:00:00": 15356000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Cost Of Revenue",
+            "2026-01-31 00:00:00": 62475000000.0,
+            "2025-01-31 00:00:00": 32639000000.0,
+            "2024-01-31 00:00:00": 16621000000.0,
+            "2023-01-31 00:00:00": 11618000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Total Revenue",
+            "2026-01-31 00:00:00": 215938000000.0,
+            "2025-01-31 00:00:00": 130497000000.0,
+            "2024-01-31 00:00:00": 60922000000.0,
+            "2023-01-31 00:00:00": 26974000000.0,
+            "2022-01-31 00:00:00": null
+        },
+        {
+            "index": "Operating Revenue",
+            "2026-01-31 00:00:00": 215938000000.0,
+            "2025-01-31 00:00:00": 130497000000.0,
+            "2024-01-31 00:00:00": 60922000000.0,
+            "2023-01-31 00:00:00": 26974000000.0,
+            "2022-01-31 00:00:00": null
+        }
+    ]
+}
+
+/debug/ticker/NVDA/ttm-income-stmt
+{
+    "symbol": "NVDA",
+    "data": [
+        {
+            "index": "Tax Effect Of Unusual Items",
+            "2026-01-31 00:00:00": 0.0
+        },
+        {
+            "index": "Tax Rate For Calcs",
+            "2026-01-31 00:00:00": 0.15117
+        },
+        {
+            "index": "Normalized EBITDA",
+            "2026-01-31 00:00:00": 144552000000.0
+        },
+        {
+            "index": "Net Income From Continuing Operation Net Minority Interest",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Reconciled Depreciation",
+            "2026-01-31 00:00:00": 2843000000.0
+        },
+        {
+            "index": "Reconciled Cost Of Revenue",
+            "2026-01-31 00:00:00": 62475000000.0
+        },
+        {
+            "index": "EBITDA",
+            "2026-01-31 00:00:00": 144552000000.0
+        },
+        {
+            "index": "EBIT",
+            "2026-01-31 00:00:00": 141709000000.0
+        },
+        {
+            "index": "Net Interest Income",
+            "2026-01-31 00:00:00": 2041000000.0
+        },
+        {
+            "index": "Interest Expense",
+            "2026-01-31 00:00:00": 259000000.0
+        },
+        {
+            "index": "Interest Income",
+            "2026-01-31 00:00:00": 2300000000.0
+        },
+        {
+            "index": "Normalized Income",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Net Income From Continuing And Discontinued Operation",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Total Expenses",
+            "2026-01-31 00:00:00": 85551000000.0
+        },
+        {
+            "index": "Total Operating Income As Reported",
+            "2026-01-31 00:00:00": 130387000000.0
+        },
+        {
+            "index": "Diluted Average Shares",
+            "2026-01-31 00:00:00": 24514000000.0
+        },
+        {
+            "index": "Basic Average Shares",
+            "2026-01-31 00:00:00": 24359000000.0
+        },
+        {
+            "index": "Diluted EPS",
+            "2026-01-31 00:00:00": 4.9
+        },
+        {
+            "index": "Basic EPS",
+            "2026-01-31 00:00:00": 4.93
+        },
+        {
+            "index": "Diluted NI Availto Com Stockholders",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Net Income Common Stockholders",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Net Income",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Net Income Including Noncontrolling Interests",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Net Income Continuous Operations",
+            "2026-01-31 00:00:00": 120067000000.0
+        },
+        {
+            "index": "Tax Provision",
+            "2026-01-31 00:00:00": 21383000000.0
+        },
+        {
+            "index": "Pretax Income",
+            "2026-01-31 00:00:00": 141450000000.0
+        },
+        {
+            "index": "Other Income Expense",
+            "2026-01-31 00:00:00": 9022000000.0
+        },
+        {
+            "index": "Other Non Operating Income Expenses",
+            "2026-01-31 00:00:00": 9022000000.0
+        },
+        {
+            "index": "Net Non Operating Interest Income Expense",
+            "2026-01-31 00:00:00": 2041000000.0
+        },
+        {
+            "index": "Interest Expense Non Operating",
+            "2026-01-31 00:00:00": 259000000.0
+        },
+        {
+            "index": "Interest Income Non Operating",
+            "2026-01-31 00:00:00": 2300000000.0
+        },
+        {
+            "index": "Operating Income",
+            "2026-01-31 00:00:00": 130387000000.0
+        },
+        {
+            "index": "Operating Expense",
+            "2026-01-31 00:00:00": 23076000000.0
+        },
+        {
+            "index": "Research And Development",
+            "2026-01-31 00:00:00": 18497000000.0
+        },
+        {
+            "index": "Selling General And Administration",
+            "2026-01-31 00:00:00": 4579000000.0
+        },
+        {
+            "index": "Gross Profit",
+            "2026-01-31 00:00:00": 153463000000.0
+        },
+        {
+            "index": "Cost Of Revenue",
+            "2026-01-31 00:00:00": 62475000000.0
+        },
+        {
+            "index": "Total Revenue",
+            "2026-01-31 00:00:00": 215938000000.0
+        },
+        {
+            "index": "Operating Revenue",
+            "2026-01-31 00:00:00": 215938000000.0
+        }
+    ]
+}
+
+/debug/ticker/NVDA/earnings-estimate
+{
+    "symbol": "NVDA",
+    "data": [
+        {
+            "period": "0q",
+            "avg": 1.77513,
+            "low": 1.69,
+            "high": 1.99,
+            "yearAgoEps": 0.81,
+            "numberOfAnalysts": 38,
+            "growth": 1.1915001
+        },
+        {
+            "period": "+1q",
+            "avg": 1.94641,
+            "low": 1.83,
+            "high": 2.24,
+            "yearAgoEps": 1.05,
+            "numberOfAnalysts": 37,
+            "growth": 0.85370004
+        },
+        {
+            "period": "0y",
+            "avg": 8.29457,
+            "low": 7.68,
+            "high": 9.4,
+            "yearAgoEps": 4.77,
+            "numberOfAnalysts": 47,
+            "growth": 0.7389
+        },
+        {
+            "period": "+1y",
+            "avg": 11.11635,
+            "low": 8.23,
+            "high": 13.88,
+            "yearAgoEps": 8.29457,
+            "numberOfAnalysts": 46,
+            "growth": 0.3402
+        }
+    ]
+}
+
+/debug/ticker/NVDA/revenue-estimate
+{
+    "symbol": "NVDA",
+    "data": [
+        {
+            "period": "0q",
+            "avg": 78744510200,
+            "low": 77896000000,
+            "high": 85512000000,
+            "numberOfAnalysts": 41,
+            "yearAgoRevenue": 44062000000,
+            "growth": 0.7871
+        },
+        {
+            "period": "+1q",
+            "avg": 86416010400,
+            "low": 82114000000,
+            "high": 96655000000,
+            "numberOfAnalysts": 39,
+            "yearAgoRevenue": 46743000000,
+            "growth": 0.84870005
+        },
+        {
+            "period": "0y",
+            "avg": 369421475040,
+            "low": 332925000000,
+            "high": 444361500000,
+            "numberOfAnalysts": 50,
+            "yearAgoRevenue": 215938000000,
+            "growth": 0.7108
+        },
+        {
+            "period": "+1y",
+            "avg": 479971041730,
+            "low": 307277000000,
+            "high": 625912800000,
+            "numberOfAnalysts": 53,
+            "yearAgoRevenue": 369421475040,
+            "growth": 0.29930001
+        }
+    ]
+}
+
+/debug/ticker/NVDA/eps-trend
+{
+    "symbol": "NVDA",
+    "data": [
+        {
+            "period": "0q",
+            "current": 1.77513,
+            "7daysAgo": 1.77513,
+            "30daysAgo": 1.77852,
+            "60daysAgo": 1.65303,
+            "90daysAgo": 1.64721
+        },
+        {
+            "period": "+1q",
+            "current": 1.94641,
+            "7daysAgo": 1.94641,
+            "30daysAgo": 1.9515,
+            "60daysAgo": 1.81155,
+            "90daysAgo": 1.80488
+        },
+        {
+            "period": "0y",
+            "current": 8.29457,
+            "7daysAgo": 8.29457,
+            "30daysAgo": 8.2316,
+            "60daysAgo": 7.66386,
+            "90daysAgo": 7.56636
+        },
+        {
+            "period": "+1y",
+            "current": 11.11635,
+            "7daysAgo": 11.11635,
+            "30daysAgo": 10.66006,
+            "60daysAgo": 9.89564,
+            "90daysAgo": 9.70212
+        }
+    ]
+}
+
+/debug/ticker/NVDA/growth-estimates
+{
+    "symbol": "NVDA",
+    "data": [
+        {
+            "period": "0q",
+            "stockTrend": 1.1915001,
+            "indexTrend": 0.1228
+        },
+        {
+            "period": "+1q",
+            "stockTrend": 0.85370004,
+            "indexTrend": 0.18040001
+        },
+        {
+            "period": "0y",
+            "stockTrend": 0.7389,
+            "indexTrend": 0.1732
+        },
+        {
+            "period": "+1y",
+            "stockTrend": 0.3402,
+            "indexTrend": 0.1671
+        },
+        {
+            "period": "LTG",
+            "stockTrend": null,
+            "indexTrend": 0.122
+        }
+    ]
+}
+
+/debug/ticker/NVDA/calendar
+{
+    "symbol": "NVDA",
+    "data": {
+        "Dividend Date": "2026-03-31",
+        "Ex-Dividend Date": "2026-03-10",
+        "Earnings Date": [
+            "2026-05-20"
+        ],
+        "Earnings High": 1.99,
+        "Earnings Low": 1.69,
+        "Earnings Average": 1.77513,
+        "Revenue High": 85512000000,
+        "Revenue Low": 77896000000,
+        "Revenue Average": 78744510200
+    }
+}
+
+/debug/ticker/NVDA/earnings-dates?limit=8
+{
+    "symbol": "NVDA",
+    "data": [
+        {
+            "Earnings Date": "2026-05-20T16:00:00-04:00",
+            "EPS Estimate": 1.78,
+            "Reported EPS": null,
+            "Surprise(%)": null
+        },
+        {
+            "Earnings Date": "2026-02-25T16:00:00-05:00",
+            "EPS Estimate": 1.54,
+            "Reported EPS": 1.62,
+            "Surprise(%)": 5.32
+        },
+        {
+            "Earnings Date": "2025-11-19T16:00:00-05:00",
+            "EPS Estimate": 1.26,
+            "Reported EPS": 1.3,
+            "Surprise(%)": 3.46
+        },
+        {
+            "Earnings Date": "2025-08-27T16:00:00-04:00",
+            "EPS Estimate": 1.01,
+            "Reported EPS": 1.05,
+            "Surprise(%)": 4.1
+        },
+        {
+            "Earnings Date": "2025-05-28T16:00:00-04:00",
+            "EPS Estimate": 0.75,
+            "Reported EPS": 0.81,
+            "Surprise(%)": 8.02
+        },
+        {
+            "Earnings Date": "2025-02-26T16:00:00-05:00",
+            "EPS Estimate": 0.85,
+            "Reported EPS": 0.89,
+            "Surprise(%)": 5.25
+        },
+        {
+            "Earnings Date": "2024-11-20T16:00:00-05:00",
+            "EPS Estimate": 0.75,
+            "Reported EPS": 0.81,
+            "Surprise(%)": 8.52
+        },
+        {
+            "Earnings Date": "2024-08-28T16:00:00-04:00",
+            "EPS Estimate": 0.64,
+            "Reported EPS": 0.68,
+            "Surprise(%)": 5.66
+        },
+        {
+            "Earnings Date": "2024-05-22T16:00:00-04:00",
+            "EPS Estimate": 0.56,
+            "Reported EPS": 0.61,
+            "Surprise(%)": 9.74
+        },
+        {
+            "Earnings Date": "2024-02-21T16:00:00-05:00",
+            "EPS Estimate": 0.46,
+            "Reported EPS": 0.52,
+            "Surprise(%)": 11.4
+        },
+        {
+            "Earnings Date": "2023-11-21T16:00:00-05:00",
+            "EPS Estimate": 0.34,
+            "Reported EPS": 0.4,
+            "Surprise(%)": 18.73
+        },
+        {
+            "Earnings Date": "2023-08-23T16:00:00-04:00",
+            "EPS Estimate": 0.21,
+            "Reported EPS": 0.27,
+            "Surprise(%)": 29.35
+        },
+        {
+            "Earnings Date": "2023-05-24T16:00:00-04:00",
+            "EPS Estimate": 0.09,
+            "Reported EPS": 0.11,
+            "Surprise(%)": 18.8
+        },
+        {
+            "Earnings Date": "2023-02-22T16:00:00-05:00",
+            "EPS Estimate": 0.08,
+            "Reported EPS": 0.09,
+            "Surprise(%)": 9.45
+        },
+        {
+            "Earnings Date": "2022-11-16T16:00:00-05:00",
+            "EPS Estimate": 0.07,
+            "Reported EPS": 0.06,
+            "Surprise(%)": -17.32
+        },
+        {
+            "Earnings Date": "2022-08-24T16:00:00-04:00",
+            "EPS Estimate": 0.05,
+            "Reported EPS": 0.05,
+            "Surprise(%)": -1.49
+        },
+        {
+            "Earnings Date": "2022-05-25T16:00:00-04:00",
+            "EPS Estimate": 0.13,
+            "Reported EPS": 0.14,
+            "Surprise(%)": 4.86
+        },
+        {
+            "Earnings Date": "2022-02-16T16:00:00-05:00",
+            "EPS Estimate": 0.12,
+            "Reported EPS": 0.13,
+            "Surprise(%)": 7.97
+        },
+        {
+            "Earnings Date": "2021-11-17T16:00:00-05:00",
+            "EPS Estimate": 0.11,
+            "Reported EPS": 0.12,
+            "Surprise(%)": 5.81
+        },
+        {
+            "Earnings Date": "2021-08-18T16:00:00-04:00",
+            "EPS Estimate": 0.1,
+            "Reported EPS": 0.1,
+            "Surprise(%)": 2.26
+        },
+        {
+            "Earnings Date": "2021-05-26T16:00:00-04:00",
+            "EPS Estimate": 0.08,
+            "Reported EPS": 0.09,
+            "Surprise(%)": 11.44
+        },
+        {
+            "Earnings Date": "2021-02-24T16:00:00-05:00",
+            "EPS Estimate": 0.07,
+            "Reported EPS": 0.08,
+            "Surprise(%)": 10.37
+        },
+        {
+            "Earnings Date": "2020-11-18T16:00:00-05:00",
+            "EPS Estimate": 0.06,
+            "Reported EPS": 0.07,
+            "Surprise(%)": 14.21
+        },
+        {
+            "Earnings Date": "2020-08-19T16:00:00-04:00",
+            "EPS Estimate": 0.05,
+            "Reported EPS": 0.05,
+            "Surprise(%)": 10.66
+        },
+        {
+            "Earnings Date": "2020-05-21T16:00:00-04:00",
+            "EPS Estimate": 0.04,
+            "Reported EPS": 0.05,
+            "Surprise(%)": 6.86
+        }
+    ]
+}
