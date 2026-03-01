@@ -6,6 +6,7 @@ from app.api.routes.search import router as search_router
 app = FastAPI(title="Stock Projections API")
 
 app.include_router(search_router)
+app.include_router(financials_router)
 
 
 @app.get("/health")
