@@ -1,27 +1,35 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
-import { getBackendHealth, getFinancials } from '../api/financialsApi';
-import type { FinancialsResponse } from '../types/financials';
+import { getBackendHealth, getFinancials } from "../api/financialsApi";
+import type { FinancialsResponse } from "../types/financials";
 
-type LoadState = 'idle' | 'loading' | 'success' | 'error';
+type LoadState = "idle" | "loading" | "success" | "error";
 
 export function FinancialsPage() {
-    const [financials, setFinancials] = useState<FinancialsResponse | null>(null);
-    const [loadState, setLoadState] = useState<LoadState>('idle');
-    const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [health, setHealth] = useState<string>("checking");
+  const [financials, setFinancials] = useState<FinancialsResponse | null>(null);
+  const [loadState, setLoadState] = useState<LoadState>("idle");
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
+  useEffect(() => {
+    void getBackendHealth()
+      .then((response) => setHealth(response.status))
+      .catch(() => setHealth("unreachable"));
+  }, []);
 
   async function handleLoadSample() {
-    setLoadState('loading');
+    setLoadState("loading");
     setErrorMessage(null);
 
     try {
-      const response = await getFinancials('NVDA');
+      const response = await getFinancials("NVDA");
       setFinancials(response);
-      setLoadState('success');
+      setLoadState("success");
     } catch (error) {
-      setLoadState('error');
-      setErrorMessage(error instanceof Error ? error.message : 'Unable to load financials.');
+      setLoadState("error");
+      setErrorMessage(
+        error instanceof Error ? error.message : "Unable to load financials.",
+      );
     }
   }
 
@@ -31,14 +39,22 @@ export function FinancialsPage() {
         <p className="eyebrow">Phase 3 / Increment 1</p>
         <h1>Financials frontend scaffold</h1>
         <p className="hero-copy">
-          The frontend shell is wired to the live FastAPI backend. This first increment keeps the UI narrow:
-          shared DTOs, an API client, and one page that can verify the data flow before search and metric groups
+          The frontend shell is wired to the live FastAPI backend. This first
+          increment keeps the UI narrow: shared DTOs, an API client, and one
+          page that can verify the data flow before search and metric groups
           land in later commits.
         </p>
 
         <div className="status-row">
-          <button className="primary-button" onClick={handleLoadSample} type="button">
-            {loadState === 'loading' ? 'Loading NVDA...' : 'Load NVDA sample'}
+          <span className={`status-pill status-${health}`}>
+            Backend: {health}
+          </span>
+          <button
+            className="primary-button"
+            onClick={handleLoadSample}
+            type="button"
+          >
+            {loadState === "loading" ? "Loading NVDA..." : "Load NVDA sample"}
           </button>
         </div>
 
@@ -78,7 +94,10 @@ export function FinancialsPage() {
               </div>
             </dl>
           ) : (
-            <p className="empty-state">Load the sample ticker to confirm the frontend can consume the live backend contract.</p>
+            <p className="empty-state">
+              Load the sample ticker to confirm the frontend can consume the
+              live backend contract.
+            </p>
           )}
         </article>
       </section>
@@ -88,22 +107,22 @@ export function FinancialsPage() {
 
 function formatCurrency(value: number | null): string {
   if (value === null) {
-    return '—';
+    return "—";
   }
 
-  return new Intl.NumberFormat('en-US', {
-    style: 'currency',
-    currency: 'USD',
+  return new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
     maximumFractionDigits: 2,
   }).format(value);
 }
 
 function formatNumber(value: number | null): string {
   if (value === null) {
-    return '—';
+    return "—";
   }
 
-  return new Intl.NumberFormat('en-US', {
+  return new Intl.NumberFormat("en-US", {
     maximumFractionDigits: 2,
   }).format(value);
 }
