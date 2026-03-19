@@ -1,7 +1,11 @@
-import type { FinancialsResponse } from '../types/financials';
-import type { SearchResult } from '../types/search';
+import type { FinancialsResponse } from "../types/financials";
+import type { SearchResult } from "../types/search";
 
-const apiBaseUrl = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') ?? '';
+const apiBaseUrl =
+  (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(
+    /\/$/,
+    "",
+  ) ?? "";
 
 async function fetchJson<T>(path: string): Promise<T> {
   const response = await fetch(`${apiBaseUrl}${path}`);
@@ -15,7 +19,7 @@ async function fetchJson<T>(path: string): Promise<T> {
 }
 
 export function getBackendHealth(): Promise<{ status: string }> {
-  return fetchJson('/health');
+  return fetchJson("/health");
 }
 
 export function searchStocks(query: string): Promise<SearchResult[]> {
@@ -24,5 +28,7 @@ export function searchStocks(query: string): Promise<SearchResult[]> {
 }
 
 export function getFinancials(symbol: string): Promise<FinancialsResponse> {
-  return fetchJson<FinancialsResponse>(`/api/financials/${encodeURIComponent(symbol)}`);
+  return fetchJson<FinancialsResponse>(
+    `/api/financials/${encodeURIComponent(symbol)}`,
+  );
 }
