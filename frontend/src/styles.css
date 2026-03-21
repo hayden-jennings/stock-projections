@@ -68,6 +68,126 @@ select {
   color: rgba(247, 242, 232, 0.8);
 }
 
+.stock-search {
+  margin-top: 1.75rem;
+}
+
+.search-label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+  color: rgba(247, 242, 232, 0.76);
+}
+
+.search-input {
+  width: 100%;
+  border: 1px solid rgba(247, 242, 232, 0.12);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  color: #f7f2e8;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.search-input::placeholder {
+  color: rgba(247, 242, 232, 0.34);
+}
+
+.search-input:focus {
+  outline: 2px solid rgba(240, 163, 106, 0.45);
+  outline-offset: 2px;
+}
+
+.search-meta-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  color: rgba(247, 242, 232, 0.56);
+  font-size: 0.9rem;
+}
+
+.search-status {
+  color: #f0c97a;
+}
+
+.search-error,
+.search-empty {
+  margin-top: 0.75rem;
+}
+
+.search-results {
+  list-style: none;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.search-result-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  border: 1px solid rgba(247, 242, 232, 0.12);
+  border-radius: 18px;
+  padding: 0.9rem 1rem;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+}
+
+.search-result-button:hover {
+  border-color: rgba(240, 163, 106, 0.35);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.search-result-primary,
+.search-result-secondary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.search-result-primary strong {
+  font-size: 1.05rem;
+}
+
+.search-result-secondary {
+  align-items: flex-end;
+  color: rgba(247, 242, 232, 0.58);
+  font-size: 0.9rem;
+}
+
+.selected-stock-banner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(247, 242, 232, 0.12);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.selected-stock-banner h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+}
+
+.selected-stock-banner h2 span {
+  color: rgba(247, 242, 232, 0.76);
+  font-size: 0.8em;
+  font-weight: 500;
+}
+
+.selected-stock-meta {
+  margin: 0;
+  align-self: end;
+  color: rgba(247, 242, 232, 0.68);
+  text-align: right;
+}
+
 .status-row {
   display: flex;
   flex-wrap: wrap;
@@ -110,6 +230,12 @@ select {
 
 .primary-button:hover {
   transform: translateY(-1px);
+}
+
+.primary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
 }
 
 .preview-grid {
@@ -170,5 +296,17 @@ select {
   .preview-grid,
   .payload-grid {
     grid-template-columns: 1fr;
+  }
+
+  .search-meta-row,
+  .search-result-button,
+  .selected-stock-banner {
+    flex-direction: column;
+  }
+
+  .search-result-secondary,
+  .selected-stock-meta {
+    align-items: flex-start;
+    text-align: left;
   }
 }
