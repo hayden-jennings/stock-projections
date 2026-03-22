@@ -1,13 +1,16 @@
 import { useEffect, useState } from "react";
 
 import { getBackendHealth, getFinancials } from "../api/financialsApi";
+import { StockSearch } from "../components/StockSearch";
 import type { FinancialsResponse } from "../types/financials";
+import type { SearchResult } from "../types/search";
 
 type LoadState = "idle" | "loading" | "success" | "error";
 
 export function FinancialsPage() {
   const [health, setHealth] = useState<string>("checking");
   const [financials, setFinancials] = useState<FinancialsResponse | null>(null);
+  const [selectedStock, setSelectedStock] = useState<SearchResult | null>(null);
   const [loadState, setLoadState] = useState<LoadState>("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
@@ -17,12 +20,18 @@ export function FinancialsPage() {
       .catch(() => setHealth("unreachable"));
   }, []);
 
-  async function handleLoadSample() {
+  async function handleLoadFinancials() {
+    if (!selectedStock) {
+      setErrorMessage("Select a stock result before loading financials.");
+      setLoadState("error");
+      return;
+    }
+
     setLoadState("loading");
     setErrorMessage(null);
 
     try {
-      const response = await getFinancials("NVDA");
+      const response = await getFinancials(selectedStock.symbol);
       setFinancials(response);
       setLoadState("success");
     } catch (error) {
@@ -33,17 +42,48 @@ export function FinancialsPage() {
     }
   }
 
+  function handleSelectStock(result: SearchResult) {
+    setSelectedStock(result);
+    setFinancials(null);
+    setLoadState("idle");
+    setErrorMessage(null);
+  }
+
   return (
     <main className="page-shell">
       <section className="hero-card">
-        <p className="eyebrow">Phase 3 / Increment 1</p>
-        <h1>Financials frontend scaffold</h1>
+        <p className="eyebrow">Phase 3 / Increment 2</p>
+        <h1>Financials search scaffold</h1>
         <p className="hero-copy">
-          The frontend shell is wired to the live FastAPI backend. This first
-          increment keeps the UI narrow: shared DTOs, an API client, and one
-          page that can verify the data flow before search and metric groups
-          land in later commits.
+          The frontend now includes the first reusable feature component: ticker
+          search wired to the live backend. This keeps the slice incremental by
+          adding search and selection before the grouped financial summary UI.
         </p>
+
+        <StockSearch
+          selectedSymbol={selectedStock?.symbol}
+          onSelect={handleSelectStock}
+        />
+
+        {selectedStock ? (
+          <div className="selected-stock-banner">
+            <div>
+              <p className="card-label">Selected ticker</p>
+              <h2>
+                {selectedStock.symbol} <span>{selectedStock.name}</span>
+              </h2>
+            </div>
+            <p className="selected-stock-meta">
+              {[
+                selectedStock.exchange,
+                selectedStock.sector,
+                selectedStock.industry,
+              ]
+                .filter(Boolean)
+                .join(" / ")}
+            </p>
+          </div>
+        ) : null}
 
         <div className="status-row">
           <span className={`status-pill status-${health}`}>
@@ -51,10 +91,15 @@ export function FinancialsPage() {
           </span>
           <button
             className="primary-button"
-            onClick={handleLoadSample}
+            onClick={handleLoadFinancials}
             type="button"
+            disabled={!selectedStock || loadState === "loading"}
           >
-            {loadState === "loading" ? "Loading NVDA..." : "Load NVDA sample"}
+            {loadState === "loading"
+              ? `Loading ${selectedStock?.symbol ?? "ticker"}...`
+              : selectedStock
+                ? `Load ${selectedStock.symbol} financials`
+                : "Select a stock first"}
           </button>
         </div>
 
@@ -65,10 +110,13 @@ export function FinancialsPage() {
         <article className="preview-card">
           <p className="card-label">What this commit adds</p>
           <ul className="feature-list">
-            <li>Vite + React + TypeScript frontend workspace</li>
-            <li>Shared types matching the backend DTO contract</li>
-            <li>One API client module for search, health, and financials</li>
-            <li>One starter Financials page</li>
+            <li>Reusable StockSearch component</li>
+            <li>Debounced calls to the live /api/search endpoint</li>
+            <li>Selected ticker state owned by the Financials page</li>
+            <li>
+              Search-driven financials loading instead of a hardcoded NVDA
+              button
+            </li>
           </ul>
         </article>
 
@@ -95,8 +143,8 @@ export function FinancialsPage() {
             </dl>
           ) : (
             <p className="empty-state">
-              Load the sample ticker to confirm the frontend can consume the
-              live backend contract.
+              Search for a stock, select a result, and load the ticker to
+              confirm the frontend can consume the live backend contract.
             </p>
           )}
         </article>
