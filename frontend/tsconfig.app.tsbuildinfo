@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/financialsapi.ts","./src/pages/financialspage.tsx","./src/types/financials.ts","./src/types/search.ts"],"version":"6.0.2"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/financialsapi.ts","./src/components/stocksearch.tsx","./src/pages/financialspage.tsx","./src/types/financials.ts","./src/types/search.ts"],"version":"6.0.2"}
