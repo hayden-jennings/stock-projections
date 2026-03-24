@@ -49,6 +49,13 @@ export function FinancialsPage() {
     setErrorMessage(null);
   }
 
+  function handleSearchInputChange() {
+    setSelectedStock(null);
+    setFinancials(null);
+    setLoadState("idle");
+    setErrorMessage(null);
+  }
+
   return (
     <main className="page-shell">
       <section className="hero-card">
@@ -63,6 +70,7 @@ export function FinancialsPage() {
         <StockSearch
           selectedSymbol={selectedStock?.symbol}
           onSelect={handleSelectStock}
+          onInputChange={handleSearchInputChange}
         />
 
         {selectedStock ? (

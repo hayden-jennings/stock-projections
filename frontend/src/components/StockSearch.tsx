@@ -8,25 +8,31 @@ type SearchStatus = "idle" | "loading" | "success" | "error";
 type StockSearchProps = {
   selectedSymbol?: string;
   onSelect: (result: SearchResult) => void;
+  onInputChange?: () => void;
 };
 
-export function StockSearch({ selectedSymbol, onSelect }: StockSearchProps) {
+export function StockSearch({
+  selectedSymbol,
+  onSelect,
+  onInputChange,
+}: StockSearchProps) {
   const inputId = useId();
   const [query, setQuery] = useState(selectedSymbol ?? "");
   const [results, setResults] = useState<SearchResult[]>([]);
   const [status, setStatus] = useState<SearchStatus>("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [selectionLocked, setSelectionLocked] = useState(false);
 
   useEffect(() => {
-    if (selectedSymbol && !query) {
+    if (selectedSymbol && query.length === 0 && !selectionLocked) {
       setQuery(selectedSymbol);
     }
-  }, [query, selectedSymbol]);
+  }, [query, selectedSymbol, selectionLocked]);
 
   useEffect(() => {
     const trimmedQuery = query.trim();
 
-    if (trimmedQuery.length < 2) {
+    if (selectionLocked || trimmedQuery.length < 2) {
       setResults([]);
       setStatus("idle");
       setErrorMessage(null);
@@ -64,13 +70,26 @@ export function StockSearch({ selectedSymbol, onSelect }: StockSearchProps) {
       isCancelled = true;
       window.clearTimeout(timeoutId);
     };
-  }, [query]);
+  }, [query, selectionLocked]);
+
+  function handleQueryChange(nextValue: string) {
+    setQuery(nextValue);
+
+    if (selectionLocked) {
+      setSelectionLocked(false);
+      setResults([]);
+      setStatus("idle");
+      setErrorMessage(null);
+      onInputChange?.();
+    }
+  }
 
   function handleSelect(result: SearchResult) {
     setQuery(`${result.symbol} · ${result.name}`);
     setResults([]);
     setStatus("idle");
     setErrorMessage(null);
+    setSelectionLocked(true);
     onSelect(result);
   }
 
@@ -87,7 +106,7 @@ export function StockSearch({ selectedSymbol, onSelect }: StockSearchProps) {
         className="search-input"
         type="text"
         value={query}
-        onChange={(event) => setQuery(event.target.value)}
+        onChange={(event) => handleQueryChange(event.target.value)}
         placeholder="Type a ticker or company name"
         autoComplete="off"
         spellCheck={false}
