@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import { getBackendHealth, getFinancials } from "../api/financialsApi";
+import { FinancialsSummary } from "../components/FinancialsSummary";
 import { StockSearch } from "../components/StockSearch";
 import type { FinancialsResponse } from "../types/financials";
 import type { SearchResult } from "../types/search";
@@ -114,71 +115,12 @@ export function FinancialsPage() {
         {errorMessage ? <p className="error-text">{errorMessage}</p> : null}
       </section>
 
-      <section className="preview-grid">
-        <article className="preview-card">
-          <p className="card-label">What this commit adds</p>
-          <ul className="feature-list">
-            <li>Reusable StockSearch component</li>
-            <li>Debounced calls to the live /api/search endpoint</li>
-            <li>Selected ticker state owned by the Financials page</li>
-            <li>
-              Search-driven financials loading instead of a hardcoded NVDA
-              button
-            </li>
-          </ul>
-        </article>
-
-        <article className="preview-card">
-          <p className="card-label">Live payload preview</p>
-          {financials ? (
-            <dl className="payload-grid">
-              <div>
-                <dt>Symbol</dt>
-                <dd>{financials.symbol}</dd>
-              </div>
-              <div>
-                <dt>Company</dt>
-                <dd>{financials.companyName}</dd>
-              </div>
-              <div>
-                <dt>Price</dt>
-                <dd>{formatCurrency(financials.overview.stockPrice)}</dd>
-              </div>
-              <div>
-                <dt>TTM PE</dt>
-                <dd>{formatNumber(financials.valuation.ttmPe)}</dd>
-              </div>
-            </dl>
-          ) : (
-            <p className="empty-state">
-              Search for a stock, select a result, and load the ticker to
-              confirm the frontend can consume the live backend contract.
-            </p>
-          )}
-        </article>
-      </section>
+      <FinancialsSummary
+        financials={financials}
+        loadState={loadState}
+        errorMessage={errorMessage}
+        selectedSymbol={selectedStock?.symbol}
+      />
     </main>
   );
-}
-
-function formatCurrency(value: number | null): string {
-  if (value === null) {
-    return "—";
-  }
-
-  return new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: "USD",
-    maximumFractionDigits: 2,
-  }).format(value);
-}
-
-function formatNumber(value: number | null): string {
-  if (value === null) {
-    return "—";
-  }
-
-  return new Intl.NumberFormat("en-US", {
-    maximumFractionDigits: 2,
-  }).format(value);
 }
