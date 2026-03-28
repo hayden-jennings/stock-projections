@@ -35,19 +35,9 @@ select {
   padding: 3rem 0 4rem;
 }
 
-.hero-card,
-.preview-card,
-.summary-shell,
-.metric-group {
-  border: 1px solid rgba(247, 242, 232, 0.12);
-  background: rgba(12, 20, 25, 0.74);
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.28);
-  backdrop-filter: blur(18px);
-}
-
 .hero-card {
-  border-radius: 28px;
-  padding: 2rem;
+  padding: 0 0 2rem;
+  border-bottom: 1px solid rgba(247, 242, 232, 0.12);
 }
 
 .eyebrow,
@@ -131,17 +121,22 @@ select {
   justify-content: space-between;
   gap: 1rem;
   text-align: left;
-  border: 1px solid rgba(247, 242, 232, 0.12);
-  border-radius: 18px;
-  padding: 0.9rem 1rem;
+  border: 0;
+  border-top: 1px solid rgba(247, 242, 232, 0.08);
+  border-radius: 0;
+  padding: 0.95rem 0;
   color: inherit;
-  background: rgba(255, 255, 255, 0.04);
+  background: transparent;
   cursor: pointer;
 }
 
+.search-results li:first-child .search-result-button {
+  border-top: 0;
+  padding-top: 0.25rem;
+}
+
 .search-result-button:hover {
-  border-color: rgba(240, 163, 106, 0.35);
-  background: rgba(255, 255, 255, 0.07);
+  color: #fff4de;
 }
 
 .search-result-primary,
@@ -166,10 +161,8 @@ select {
   justify-content: space-between;
   gap: 1rem;
   margin-top: 1.25rem;
-  padding: 1rem 1.1rem;
-  border: 1px solid rgba(247, 242, 232, 0.12);
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.04);
+  padding: 1rem 0 0;
+  border-top: 1px solid rgba(247, 242, 232, 0.12);
 }
 
 .selected-stock-banner h2 {
@@ -249,8 +242,8 @@ select {
 
 .summary-shell {
   margin-top: 1.25rem;
-  border-radius: 28px;
-  padding: 1.5rem;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid rgba(247, 242, 232, 0.12);
 }
 
 .summary-state-card {
@@ -297,13 +290,12 @@ select {
 
 .summary-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
 }
 
 .metric-group {
-  border-radius: 22px;
-  padding: 1.25rem;
+  padding-top: 0.35rem;
 }
 
 .metric-list {
@@ -335,11 +327,6 @@ select {
   margin: 0;
   text-align: right;
   font-weight: 700;
-}
-
-.preview-card {
-  border-radius: 24px;
-  padding: 1.5rem;
 }
 
 .feature-list {
@@ -381,15 +368,13 @@ select {
   }
 
   .hero-card,
-  .preview-card,
   .summary-shell,
   .metric-group {
-    padding: 1.25rem;
+    padding-top: 1.25rem;
   }
 
   .preview-grid,
-  .payload-grid,
-  .summary-grid {
+  .payload-grid {
     grid-template-columns: 1fr;
   }
 
