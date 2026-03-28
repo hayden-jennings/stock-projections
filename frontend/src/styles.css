@@ -162,7 +162,6 @@ select {
   gap: 1rem;
   margin-top: 1.25rem;
   padding: 1rem 0 0;
-  border-top: 1px solid rgba(247, 242, 232, 0.12);
 }
 
 .selected-stock-banner h2 {
@@ -243,7 +242,7 @@ select {
 .summary-shell {
   margin-top: 1.25rem;
   padding: 1.5rem 0 0;
-  border-top: 1px solid rgba(247, 242, 232, 0.12);
+  {{/* border-top: 1px solid rgba(247, 242, 232, 0.12); */}}
 }
 
 .summary-state-card {

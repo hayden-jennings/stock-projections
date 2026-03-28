@@ -74,7 +74,7 @@ export function FinancialsPage() {
           onInputChange={handleSearchInputChange}
         />
 
-        {selectedStock ? (
+        {selectedStock && !financials ? (
           <div className="selected-stock-banner">
             <div>
               <p className="card-label">Selected ticker</p>
