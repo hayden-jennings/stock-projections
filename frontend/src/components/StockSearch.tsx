@@ -9,12 +9,20 @@ type StockSearchProps = {
   selectedSymbol?: string;
   onSelect: (result: SearchResult) => void;
   onInputChange?: () => void;
+  label?: string;
+  hint?: string;
+  className?: string;
+  hideSuggestions?: boolean;
 };
 
 export function StockSearch({
   selectedSymbol,
   onSelect,
   onInputChange,
+  label = "Search for a stock",
+  hint = "Try NVDA, AAPL, or Microsoft",
+  className,
+  hideSuggestions = false,
 }: StockSearchProps) {
   const inputId = useId();
   const [query, setQuery] = useState(selectedSymbol ?? "");
@@ -94,12 +102,15 @@ export function StockSearch({
   }
 
   const shouldShowEmptyState =
-    query.trim().length >= 2 && status === "success" && results.length === 0;
+    !hideSuggestions &&
+    query.trim().length >= 2 &&
+    status === "success" &&
+    results.length === 0;
 
   return (
-    <div className="stock-search">
+    <div className={["stock-search", className].filter(Boolean).join(" ")}>
       <label className="search-label" htmlFor={inputId}>
-        Search for a stock
+        {label}
       </label>
       <input
         id={inputId}
@@ -113,7 +124,7 @@ export function StockSearch({
       />
 
       <div className="search-meta-row">
-        <span className="search-hint">Try NVDA, AAPL, or Microsoft</span>
+        <span className="search-hint">{hint}</span>
         {status === "loading" ? (
           <span className="search-status">Searching...</span>
         ) : null}
@@ -123,7 +134,7 @@ export function StockSearch({
         <p className="error-text search-error">{errorMessage}</p>
       ) : null}
 
-      {results.length > 0 ? (
+      {!hideSuggestions && results.length > 0 ? (
         <ul
           className="search-results"
           role="listbox"

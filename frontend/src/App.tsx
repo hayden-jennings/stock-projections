@@ -1,6 +1,196 @@
+import { useEffect, useState } from "react";
+
+import { getFinancials } from "./api/financialsApi";
+import { StockSearch } from "./components/StockSearch";
+import { EarningsResearchPage } from "./pages/EarningsResearchPage";
 import { FinancialsPage } from "./pages/FinancialsPage";
+import { ProjectionsPage } from "./pages/ProjectionsPage";
+import type { FinancialsResponse } from "./types/financials";
+import type { SearchResult } from "./types/search";
 import "./styles.css";
 
+type AppTab = "financials" | "projections" | "earnings";
+type LoadState = "idle" | "loading" | "success" | "error";
+
 export default function App() {
-  return <FinancialsPage />;
+  const [activeTab, setActiveTab] = useState<AppTab>("financials");
+  const [selectedStock, setSelectedStock] = useState<SearchResult | null>(null);
+  const [hasEnteredWorkspace, setHasEnteredWorkspace] = useState(false);
+  const [financials, setFinancials] = useState<FinancialsResponse | null>(null);
+  const [financialsLoadState, setFinancialsLoadState] =
+    useState<LoadState>("idle");
+  const [financialsErrorMessage, setFinancialsErrorMessage] = useState<
+    string | null
+  >(null);
+
+  useEffect(() => {
+    if (!selectedStock) {
+      setFinancials(null);
+      setFinancialsLoadState("idle");
+      setFinancialsErrorMessage(null);
+      return;
+    }
+
+    let isCancelled = false;
+    setFinancials(null);
+    setFinancialsLoadState("loading");
+    setFinancialsErrorMessage(null);
+
+    void getFinancials(selectedStock.symbol)
+      .then((response) => {
+        if (isCancelled) {
+          return;
+        }
+
+        setFinancials(response);
+        setFinancialsLoadState("success");
+      })
+      .catch((error) => {
+        if (isCancelled) {
+          return;
+        }
+
+        setFinancialsLoadState("error");
+        setFinancialsErrorMessage(
+          error instanceof Error ? error.message : "Unable to load financials.",
+        );
+      });
+
+    return () => {
+      isCancelled = true;
+    };
+  }, [selectedStock]);
+
+  function handleSelectStock(result: SearchResult) {
+    setSelectedStock(result);
+    setActiveTab("financials");
+    setHasEnteredWorkspace(true);
+  }
+
+  function handleSearchInputChange() {
+    setSelectedStock(null);
+    setFinancials(null);
+    setFinancialsLoadState("idle");
+    setFinancialsErrorMessage(null);
+  }
+
+  async function handleReloadFinancials() {
+    if (!selectedStock) {
+      return;
+    }
+
+    setFinancialsLoadState("loading");
+    setFinancialsErrorMessage(null);
+
+    try {
+      const response = await getFinancials(selectedStock.symbol);
+      setFinancials(response);
+      setFinancialsLoadState("success");
+    } catch (error) {
+      setFinancialsLoadState("error");
+      setFinancialsErrorMessage(
+        error instanceof Error ? error.message : "Unable to load financials.",
+      );
+    }
+  }
+
+  if (!hasEnteredWorkspace) {
+    return (
+      <main className="landing-page">
+        <section className="landing-inner">
+          <p className="eyebrow">StockProjections.io</p>
+
+          <p className="landing-copy">Start with a ticker or company name.</p>
+          <div className="landing-search-wrap">
+            <StockSearch
+              onSelect={handleSelectStock}
+              label=""
+              hint="Try NVDA, MSFT, or AAPL"
+              className="landing-stock-search"
+            />
+          </div>
+        </section>
+      </main>
+    );
+  }
+
+  return (
+    <main className="workspace-shell">
+      <header className="workspace-header page-shell">
+        <div className="workspace-brand-block">
+          <h1 className="workspace-brand-title">StockProjections.io</h1>
+        </div>
+
+        <div className="workspace-toolbar">
+          <div className="workspace-search-block">
+            <StockSearch
+              selectedSymbol={selectedStock?.symbol}
+              onSelect={handleSelectStock}
+              onInputChange={handleSearchInputChange}
+              label="Change company"
+              hint="Search again to move between Financials, Projections, and Earnings research"
+              className="workspace-stock-search"
+              hideSuggestions={financialsLoadState === "success"}
+            />
+          </div>
+
+          <div className="workspace-action-block">
+            <button
+              className="primary-button workspace-reload-button"
+              onClick={handleReloadFinancials}
+              type="button"
+              disabled={!selectedStock || financialsLoadState === "loading"}
+            >
+              {financialsLoadState === "loading"
+                ? `Loading ${selectedStock?.symbol ?? "ticker"}...`
+                : selectedStock
+                  ? `Reload ${selectedStock.symbol}`
+                  : "Select a stock first"}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div className="page-shell">
+        <nav className="tab-nav" aria-label="Research pages">
+          <button
+            className={`tab-button ${activeTab === "financials" ? "tab-button-active" : ""}`}
+            type="button"
+            onClick={() => setActiveTab("financials")}
+          >
+            Financials
+          </button>
+          <button
+            className={`tab-button ${activeTab === "projections" ? "tab-button-active" : ""}`}
+            type="button"
+            onClick={() => setActiveTab("projections")}
+          >
+            Projections
+          </button>
+          <button
+            className={`tab-button ${activeTab === "earnings" ? "tab-button-active" : ""}`}
+            type="button"
+            onClick={() => setActiveTab("earnings")}
+          >
+            Earnings / Conference Research
+          </button>
+        </nav>
+
+        {activeTab === "financials" ? (
+          <FinancialsPage
+            selectedStockSymbol={selectedStock?.symbol}
+            financials={financials}
+            loadState={financialsLoadState}
+            errorMessage={financialsErrorMessage}
+          />
+        ) : null}
+        {activeTab === "projections" ? (
+          <ProjectionsPage selectedStock={selectedStock} />
+        ) : null}
+        {activeTab === "earnings" ? (
+          <EarningsResearchPage selectedStock={selectedStock} />
+        ) : null}
+      </div>
+    </main>
+  );
 }
