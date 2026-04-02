@@ -18,6 +18,7 @@ export function FinancialsSummary({
     return (
       <section className="summary-shell summary-state-card">
         <p className="card-label">Financials</p>
+        <div className="loading-spinner" aria-hidden="true" />
         <p className="summary-state-copy">
           Loading {selectedSymbol ?? "ticker"} financials from the backend...
         </p>

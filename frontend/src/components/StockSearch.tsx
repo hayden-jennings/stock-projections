@@ -29,13 +29,21 @@ export function StockSearch({
   const [results, setResults] = useState<SearchResult[]>([]);
   const [status, setStatus] = useState<SearchStatus>("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
-  const [selectionLocked, setSelectionLocked] = useState(false);
+  const [selectionLocked, setSelectionLocked] = useState(
+    Boolean(selectedSymbol),
+  );
 
   useEffect(() => {
     if (selectedSymbol && query.length === 0 && !selectionLocked) {
       setQuery(selectedSymbol);
     }
   }, [query, selectedSymbol, selectionLocked]);
+
+  useEffect(() => {
+    if (selectedSymbol) {
+      setSelectionLocked(true);
+    }
+  }, [selectedSymbol]);
 
   useEffect(() => {
     const trimmedQuery = query.trim();

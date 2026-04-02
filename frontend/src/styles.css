@@ -58,6 +58,22 @@ select {
   margin: 2rem auto 0;
 }
 
+.landing-loading-state {
+  display: grid;
+  place-items: center;
+  min-height: 40vh;
+}
+
+.loading-spinner {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 1rem auto;
+  border: 3px solid rgba(247, 242, 232, 0.14);
+  border-top-color: #f0a36a;
+  border-radius: 999px;
+  animation: spin 0.9s linear infinite;
+}
+
 .workspace-shell {
   min-height: 100vh;
   padding: 2rem 0 4rem;
@@ -385,6 +401,16 @@ select {
 
 .error-text {
   color: #ff9b8d;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @media (max-width: 720px) {

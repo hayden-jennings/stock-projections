@@ -61,10 +61,20 @@ export default function App() {
     };
   }, [selectedStock]);
 
+  useEffect(() => {
+    if (
+      !hasEnteredWorkspace &&
+      selectedStock &&
+      financialsLoadState !== "idle" &&
+      financialsLoadState !== "loading"
+    ) {
+      setHasEnteredWorkspace(true);
+    }
+  }, [financialsLoadState, hasEnteredWorkspace, selectedStock]);
+
   function handleSelectStock(result: SearchResult) {
     setSelectedStock(result);
     setActiveTab("financials");
-    setHasEnteredWorkspace(true);
   }
 
   function handleSearchInputChange() {
@@ -95,6 +105,20 @@ export default function App() {
   }
 
   if (!hasEnteredWorkspace) {
+    if (selectedStock && financialsLoadState === "loading") {
+      return (
+        <main className="landing-page">
+          <section className="landing-inner landing-loading-state">
+            <p className="eyebrow">StockProjections.io</p>
+            <div className="loading-spinner" aria-hidden="true" />
+            <p className="landing-copy">
+              Loading normalized financials for {selectedStock.symbol}.
+            </p>
+          </section>
+        </main>
+      );
+    }
+
     return (
       <main className="landing-page">
         <section className="landing-inner">
@@ -130,7 +154,7 @@ export default function App() {
               label="Change company"
               hint="Search again to move between Financials, Projections, and Earnings research"
               className="workspace-stock-search"
-              hideSuggestions={financialsLoadState === "success"}
+              hideSuggestions={selectedStock !== null}
             />
           </div>
 
