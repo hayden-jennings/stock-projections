@@ -71,7 +71,7 @@ select {
   border: 3px solid rgba(247, 242, 232, 0.14);
   border-top-color: #f0a36a;
   border-radius: 999px;
-  animation: spin 0.9s linear infinite;
+  animation: spin 2s linear infinite;
 }
 
 .workspace-shell {

@@ -78,10 +78,7 @@ export default function App() {
   }
 
   function handleSearchInputChange() {
-    setSelectedStock(null);
-    setFinancials(null);
-    setFinancialsLoadState("idle");
-    setFinancialsErrorMessage(null);
+    // Keep the active page state intact while the user edits draft search text.
   }
 
   async function handleReloadFinancials() {
@@ -154,7 +151,6 @@ export default function App() {
               label="Change company"
               hint="Search again to move between Financials, Projections, and Earnings research"
               className="workspace-stock-search"
-              hideSuggestions={selectedStock !== null}
             />
           </div>
 
