@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 import { searchStocks } from "../api/financialsApi";
 import type { SearchResult } from "../types/search";
@@ -25,6 +25,7 @@ export function StockSearch({
   hideSuggestions = false,
 }: StockSearchProps) {
   const inputId = useId();
+  const previousSelectedSymbolRef = useRef<string | undefined>(selectedSymbol);
   const [query, setQuery] = useState(selectedSymbol ?? "");
   const [results, setResults] = useState<SearchResult[]>([]);
   const [status, setStatus] = useState<SearchStatus>("idle");
@@ -34,15 +35,18 @@ export function StockSearch({
   );
 
   useEffect(() => {
-    if (selectedSymbol && query.length === 0 && !selectionLocked) {
+    if (
+      selectedSymbol &&
+      previousSelectedSymbolRef.current !== selectedSymbol
+    ) {
       setQuery(selectedSymbol);
-    }
-  }, [query, selectedSymbol, selectionLocked]);
-
-  useEffect(() => {
-    if (selectedSymbol) {
       setSelectionLocked(true);
+      setResults([]);
+      setStatus("idle");
+      setErrorMessage(null);
     }
+
+    previousSelectedSymbolRef.current = selectedSymbol;
   }, [selectedSymbol]);
 
   useEffect(() => {
