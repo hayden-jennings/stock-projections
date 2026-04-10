@@ -94,10 +94,11 @@ select {
 .workspace-brand-title {
   margin: 0;
   text-align: center;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
-  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-size: clamp(1.0rem, 2vw, 1.3rem);
   color: #f0a36a;
+  font-weight: 300;
 }
 
 .workspace-title,
@@ -294,7 +295,7 @@ select {
 
 .summary-shell {
   margin-top: 1.25rem;
-  padding: 1.5rem 0 0;
+  padding: 1.5rem 0rem 0rem;
 }
 
 .summary-state-card {
