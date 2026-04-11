@@ -1,4 +1,5 @@
 import type { FinancialsResponse } from "../types/financials";
+import type { ProjectionsBaselineResponse } from "../types/projections";
 import type { SearchResult } from "../types/search";
 
 const apiBaseUrl =
@@ -30,5 +31,13 @@ export function searchStocks(query: string): Promise<SearchResult[]> {
 export function getFinancials(symbol: string): Promise<FinancialsResponse> {
   return fetchJson<FinancialsResponse>(
     `/api/financials/${encodeURIComponent(symbol)}`,
+  );
+}
+
+export function getProjections(
+  symbol: string,
+): Promise<ProjectionsBaselineResponse> {
+  return fetchJson<ProjectionsBaselineResponse>(
+    `/api/projections/${encodeURIComponent(symbol)}`,
   );
 }
