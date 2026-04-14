@@ -96,7 +96,7 @@ select {
   text-align: center;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  font-size: clamp(1.0rem, 2vw, 1.3rem);
+  font-size: clamp(1rem, 2vw, 1.3rem);
   color: #f0a36a;
   font-weight: 300;
 }
@@ -395,6 +395,52 @@ select {
   color: rgba(247, 242, 232, 0.76);
 }
 
+.projections-page {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.projections-state-block {
+  display: grid;
+  justify-items: start;
+}
+
+.projections-state-block .loading-spinner {
+  margin: 0 0 1rem;
+}
+
+.projections-baseline-shell {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.projections-baseline-copy {
+  margin: 0;
+}
+
+.projections-top-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(247, 242, 232, 0.12);
+}
+
+.projections-top-summary dt {
+  margin-bottom: 0.35rem;
+  color: rgba(247, 242, 232, 0.58);
+}
+
+.projections-top-summary dd {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.projections-baseline-list {
+  margin: 0;
+}
+
 .empty-state,
 .error-text {
   color: rgba(247, 242, 232, 0.74);
@@ -431,6 +477,10 @@ select {
   .summary-shell,
   .metric-group {
     padding-top: 1.25rem;
+  }
+
+  .projections-top-summary {
+    grid-template-columns: 1fr;
   }
 
   .search-meta-row,
