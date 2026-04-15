@@ -441,6 +441,87 @@ select {
   margin: 0;
 }
 
+.projections-scenario-section {
+  display: grid;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(247, 242, 232, 0.12);
+}
+
+.projections-scenario-header {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.projections-scenario-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.projections-scenario-header p {
+  margin: 0;
+  color: rgba(247, 242, 232, 0.62);
+}
+
+.projections-table-wrap {
+  overflow-x: auto;
+}
+
+.projections-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+}
+
+.projections-table th,
+.projections-table td {
+  padding: 0.8rem 0.65rem;
+  border-top: 1px solid rgba(247, 242, 232, 0.08);
+  text-align: right;
+  vertical-align: middle;
+}
+
+.projections-table thead th {
+  border-top: 0;
+  color: rgba(247, 242, 232, 0.62);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.projections-table th:first-child,
+.projections-table td:first-child {
+  position: sticky;
+  left: 0;
+  background: #11181d;
+}
+
+.projections-table tbody th {
+  min-width: 180px;
+  color: #f7f2e8;
+  font-weight: 500;
+  text-align: left;
+}
+
+.projection-input {
+  width: 5.1rem;
+  border: 1px solid rgba(247, 242, 232, 0.12);
+  border-radius: 12px;
+  padding: 0.45rem 0.55rem;
+  color: #f7f2e8;
+  background: rgba(255, 255, 255, 0.04);
+  text-align: right;
+}
+
+.projection-input-suffix {
+  margin-left: 0.3rem;
+  color: rgba(247, 242, 232, 0.54);
+}
+
+.muted-cell {
+  color: rgba(247, 242, 232, 0.42);
+}
+
 .empty-state,
 .error-text {
   color: rgba(247, 242, 232, 0.74);
