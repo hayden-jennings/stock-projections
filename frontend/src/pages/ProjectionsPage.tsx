@@ -6,11 +6,7 @@ import type { SearchResult } from "../types/search";
 
 type LoadState = "idle" | "loading" | "success" | "error";
 
-type AssumptionField =
-  | "revenueGrowth"
-  | "netMargin"
-  | "peLow"
-  | "peHigh";
+type AssumptionField = "revenueGrowth" | "netMargin" | "peLow" | "peHigh";
 
 type ScenarioAssumption = {
   revenueGrowth: number;
@@ -53,9 +49,7 @@ export function ProjectionsPage({ selectedStock }: ProjectionsPageProps) {
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [projectionAssumptions, setProjectionAssumptions] = useState<
     ScenarioAssumption[]
-  >(
-    createProjectionAssumptions(),
-  );
+  >(createProjectionAssumptions());
 
   useEffect(() => {
     if (!selectedStock) {
@@ -198,7 +192,9 @@ export function ProjectionsPage({ selectedStock }: ProjectionsPageProps) {
           <section className="projections-scenario-section">
             <div className="projections-scenario-header">
               <h3>Projection Model</h3>
-              <p>Edit growth, margin, and valuation assumptions for years 2 to 5.</p>
+              <p>
+                Edit growth, margin, and valuation assumptions for years 2 to 5.
+              </p>
             </div>
 
             <div className="projections-table-wrap">
@@ -295,7 +291,9 @@ export function ProjectionsPage({ selectedStock }: ProjectionsPageProps) {
                   <tr>
                     <th scope="row">EPS</th>
                     {projectionRows.map((row) => (
-                      <td key={`${row.yearLabel}-eps`}>{formatCurrency(row.eps)}</td>
+                      <td key={`${row.yearLabel}-eps`}>
+                        {formatCurrency(row.eps)}
+                      </td>
                     ))}
                   </tr>
                   <tr>
@@ -426,7 +424,9 @@ function buildProjectionRows(
   const baselineEps = baseline.current_eps;
   const currentPrice = baseline.current_stock_price;
   const sharesOutstanding = baseline.shares_outstanding;
-  const baseYear = Number(baseline.current_year_label ?? new Date().getFullYear());
+  const baseYear = Number(
+    baseline.current_year_label ?? new Date().getFullYear(),
+  );
   let previousRevenue = baselineRevenue;
 
   return assumptions.map((assumption, index) => {
@@ -454,10 +454,11 @@ function buildProjectionRows(
       previousRevenue === null
         ? null
         : previousRevenue * (1 + assumption.revenueGrowth);
-    const netIncome =
-      revenue === null ? null : revenue * assumption.netMargin;
+    const netIncome = revenue === null ? null : revenue * assumption.netMargin;
     const eps =
-      netIncome === null || sharesOutstanding === null || sharesOutstanding === 0
+      netIncome === null ||
+      sharesOutstanding === null ||
+      sharesOutstanding === 0
         ? null
         : netIncome / sharesOutstanding;
     const sharePriceLow = eps === null ? null : eps * assumption.peLow;
@@ -480,7 +481,9 @@ function buildProjectionRows(
       cagrLow:
         index < 2 ? null : calculateCagr(sharePriceLow, currentPrice, yearsOut),
       cagrHigh:
-        index < 2 ? null : calculateCagr(sharePriceHigh, currentPrice, yearsOut),
+        index < 2
+          ? null
+          : calculateCagr(sharePriceHigh, currentPrice, yearsOut),
     };
   });
 }
