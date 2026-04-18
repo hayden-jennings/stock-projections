@@ -22,6 +22,8 @@ export default function App() {
   const [financialsErrorMessage, setFinancialsErrorMessage] = useState<
     string | null
   >(null);
+  const companyTitle =
+    financials?.companyName ?? selectedStock?.name ?? selectedStock?.symbol;
 
   useEffect(() => {
     if (!selectedStock) {
@@ -172,6 +174,13 @@ export default function App() {
       </header>
 
       <div className="page-shell">
+        <div className="workspace-page-header">
+          <h2 className="workspace-title">{companyTitle ?? "Workspace"}</h2>
+          {selectedStock ? (
+            <p className="workspace-company-symbol">{selectedStock.symbol}</p>
+          ) : null}
+        </div>
+
         <nav className="tab-nav" aria-label="Research pages">
           <button
             className={`tab-button ${activeTab === "financials" ? "tab-button-active" : ""}`}
@@ -207,9 +216,7 @@ export default function App() {
         {activeTab === "projections" ? (
           <ProjectionsPage selectedStock={selectedStock} />
         ) : null}
-        {activeTab === "earnings" ? (
-          <EarningsResearchPage selectedStock={selectedStock} />
-        ) : null}
+        {activeTab === "earnings" ? <EarningsResearchPage /> : null}
       </div>
     </main>
   );

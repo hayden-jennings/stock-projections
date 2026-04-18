@@ -114,13 +114,6 @@ export function ProjectionsPage({ selectedStock }: ProjectionsPageProps) {
 
   return (
     <section className="placeholder-page projections-page">
-      <p className="eyebrow">Projections</p>
-      <h2>
-        {selectedStock
-          ? `${selectedStock.symbol} projections`
-          : "Projections workspace"}
-      </h2>
-
       {loadState === "loading" ? (
         <div className="projections-state-block">
           <div className="loading-spinner" aria-hidden="true" />
@@ -430,6 +423,8 @@ function buildProjectionRows(
   let previousRevenue = baselineRevenue;
 
   return assumptions.map((assumption, index) => {
+    const projectionYear = index + 1;
+
     if (index === 0) {
       return {
         yearLabel: String(baseYear),
@@ -437,7 +432,9 @@ function buildProjectionRows(
         revenueGrowth: null,
         netIncome: baselineNetIncome,
         netMargin:
-          baselineRevenue && baselineNetIncome
+          baselineRevenue !== null &&
+          baselineRevenue !== 0 &&
+          baselineNetIncome !== null
             ? baselineNetIncome / baselineRevenue
             : assumption.netMargin,
         eps: baselineEps,
@@ -479,9 +476,11 @@ function buildProjectionRows(
       sharePriceLow,
       sharePriceHigh,
       cagrLow:
-        index < 2 ? null : calculateCagr(sharePriceLow, currentPrice, yearsOut),
+        projectionYear < 3
+          ? null
+          : calculateCagr(sharePriceLow, currentPrice, yearsOut),
       cagrHigh:
-        index < 2
+        projectionYear < 3
           ? null
           : calculateCagr(sharePriceHigh, currentPrice, yearsOut),
     };
