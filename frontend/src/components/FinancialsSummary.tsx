@@ -52,9 +52,6 @@ export function FinancialsSummary({
       <header className="summary-header">
         <div>
           <p className="card-label">Normalized Financials</p>
-          <h2>
-            {financials.companyName} <span>{financials.symbol}</span>
-          </h2>
           <p className="summary-subtitle">
             {[financials.sector, financials.industry]
               .filter(Boolean)
